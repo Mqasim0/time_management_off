@@ -175,3 +175,10 @@ And join the Nx community:
 - [Follow us on X](https://twitter.com/nxdevtools) or [LinkedIn](https://www.linkedin.com/company/nrwl)
 - [Our Youtube channel](https://www.youtube.com/@nxdevtools)
 - [Our blog](https://nx.dev/blog?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5b1b15df-4858-46cc-9c1f-2059748471b3" />
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/15fb0bb1-960d-4f67-a759-23a3a98a993b" />
+
+
